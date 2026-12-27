@@ -1,0 +1,11 @@
+{
+  "catalog": [
+    {"title": "Tide tables", "url": "https://coast.example/tides"},
+    {"title": "Harbor guide", "url": "https://PORT.example/guide?utm_source=catalog#map"},
+    {"title": "Guide mirror link", "url": "https://port.example/guide"}
+  ],
+  "index": [
+    {"title": "Harbor guide", "url": "https://port.example/guide"},
+    {"title": "Ferry schedule", "url": "https://port.example/ferry?season=winter"}
+  ]
+}
